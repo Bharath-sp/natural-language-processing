@@ -63,9 +63,7 @@ $$
 
 All the $\mathbf{t}$ and $\mathbf{h}$ vectors are of the shape $1\times d$. The input and output dimensions of transformer blocks are matched so they can be stacked. Transformers for large language models stack many of these blocks, typically 12 to 96 such blocks.
 
-When we use this architecture for language modeling: at the earlier transformer blocks, the residual stream represents the current token. At the highest transformer blocks, the residual stream represents the following token,
-since at the very end it’s being trained to predict the next token. At the very end of the last transformer block, there is a single extra layer norm that is run on
-the last $\mathbf{h}_i$ of each token stream (just below the language model head layer).
+When we use this architecture for language modeling: at the earlier transformer blocks, the residual stream represents the current token. At the highest transformer blocks, the residual stream represents the following token, since at the very end it’s being trained to predict the next token. At the very end of the last transformer block, there is a single extra layer norm that is run on the last $\mathbf{h}_i$ of each token stream (just below the language model head layer).
 
 <div class="admonition tip">
   <p class="admonition-title">TIP</p>

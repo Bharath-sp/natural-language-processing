@@ -113,7 +113,7 @@ Calculate the loss on the training corpus, which is the sum of the negative log 
 
 $$
 \begin{align*}
-\text{likehood} &= (0.0447)^{10} + (0.0030)^5 + (0.0024)^{12} + (0.0000612)^4 + (0.0006)^5 \\ 
+\text{likehood} &= (0.0447)^{10} \cdot (0.0030)^5 \cdot (0.0024)^{12} \cdot (0.0000612)^4 + (0.0006)^5 \\ 
 L = -\ln \text{likehood} & = 10 * (-\ln(0.0447)) + 5 * (-\ln(0.0030)) + 12 * (-\ln(0.0024)) + 4 * (-\ln(0.0000612)) + 5 * (-\ln(0.0006)) = 211.4 \\
 \end{align*}
 $$

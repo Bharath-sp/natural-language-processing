@@ -103,11 +103,11 @@ This gives us the probability of the entire sentence as per the model. For examp
 
 * $\mathbf{h}_0=\mathbf{0}$ and $\mathbf{x}_1$ - the vector corresponding to the start token. The model will output $\mathbf{h}_1$ and $\hat{\mathbf{y}}_1$ from which we take the probability of the correct next word 'I', that is, $\hat{\mathbf{y}}_1$['I']. This gives us $P(\text{I} \, | \, \text{<s>})$.
 
-* Then, we pass $\mathbf{h}_1$ and $\mathbf{x}_2$ - the vector corresponding to the correct next word, 'I'. This gives us the output $\hat{\mathbf{y}}_2$ from which we take the probability of the correct next word 'love', that is, $\hat{\mathbf{y}}_1$['love'].  This gives us $P(\text{love} \, | \, \text{I})$.
+* Then, we pass $\mathbf{h}_1$ and $\mathbf{x}_2$ - the vector corresponding to the correct next word, 'I'. This gives us the output $\hat{\mathbf{y}}_2$ from which we take the probability of the correct next word 'love', that is, $\hat{\mathbf{y}}_1$['love'].  This gives us $P(\text{love} \, | \, \text{<s>}, \text{I})$. Note that the information about $\text{<s>}$ is coming from $\mathbf{h}_1$.
 
 * And so on.
 
-Once we have these (bigram) probabilities, we multiply them to get the probability of the sentence.
+Once we have these probabilities, we multiply them to get the probability of the sentence.
 
 <div class="admonition warning">
   <p class="admonition-title">WARNING</p>

@@ -41,4 +41,4 @@ Coherence is a property of a well-written text. Coherence detection helps in mea
 
 ## Miscellaneous
 * **Lexical chains**: All words that refer to the same topic. Different from the coreference chain.
-* **Entity grid**: Rows are entities and columns are sentences. For each entity, we see its transition across sentences. In a real discourse, the transitions are mostly smooth such as {S, X, -, -} and {X, -, -}. And not abrupt such as {X, -, S}. This transition property can help in measuring/detecting coherence in an automated manner. It can be used to check if the given text is a real discourse or not
+* **Entity grid**: Rows are entities and columns are sentences. For each entity, we see its transition across sentences. In a real discourse, the transitions are mostly smooth such as {S, X, -, -} and {X, -, -}. And not abrupt such as {X, -, S}. This transition property can help in measuring/detecting coherence in an automated manner. It can be used to check if the given text is a real discourse or not.

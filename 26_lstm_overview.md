@@ -9,8 +9,7 @@ toc: true
 {:toc}
 
 ## Cons of RNNs
-In practice, it is quite difficult to train RNNs for tasks that require a network to make use of information distant from the current point of processing. Despite having access
-to the entire preceding sequence, the information encoded in hidden states tends to be fairly local, more relevant to the most recent parts of the input sequence and recent decisions.
+In practice, it is quite difficult to train RNNs for tasks that require a network to make use of information distant from the current point of processing. Despite having access to the entire preceding sequence, the information encoded in hidden states tends to be fairly local, more relevant to the most recent parts of the input sequence and recent decisions.
 
 One reason for the inability of RNNs to carry forward critical information is that the weights that determine the values in the hidden layer are being asked to perform two tasks simultaneously:
 

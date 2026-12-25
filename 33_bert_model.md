@@ -200,4 +200,4 @@ If we are training a BERT-like model from scratch, we initialize embeddings (inc
    ↓
 * Embeddings become meaningful. Note that the initial embeddings $\mathbf{E}$ are also updated during training.
 
-Note here we haven't used any pretrained embeddings such as Word2Vec or GloVe to start with. But if it required, we can train a Word2Vec or GloVe on our corpus, and use the embeddings learned by Word2Vec to start with. In this case $\mathbf{E}$ is fixed, it is not updated during training.
+Note here we haven't used any pretrained embeddings such as Word2Vec or GloVe to start with. But if required, we can train a Word2Vec or GloVe on our corpus, and use the embeddings learned by Word2Vec to start with. In this case $\mathbf{E}$ is fixed, it is not updated during training.
